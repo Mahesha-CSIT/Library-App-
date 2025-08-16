@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/reportScrollView"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp"
+    android:background="#ffffff">
+
+    <LinearLayout
+        android:id="@+id/report_layout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Generate Reports"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Student Report -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Student Report:\nTotal Students: 10\nMost Active: Rafi\nLeast Active: Rina"
+            android:textColor="@color/black"
+            android:layout_marginBottom="12dp" />
+
+        <!-- Book Report -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="@color/black"
+            android:text="Book Report:\nTotal Books: 120\nAvailable: 90\nIssued: 30"
+            android:layout_marginBottom="12dp" />
+
+        <!-- Fine Report -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="@color/black"
+            android:text="Fine Report:\nTotal Fines Collected: 500\nPending Fines: 100"
+            android:layout_marginBottom="12dp" />
+
+        <!-- Issue/Return Report -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="@color/black"
+            android:text="Issue/Return Report:\nBooks Issued Today: 5\nReturned Today: 3"
+            android:layout_marginBottom="12dp" />
+
+        <!-- Custom Report Section -->
+        <EditText
+            android:id="@+id/customReport"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColor="@color/black"
+            android:hint="Write any custom report here..."
+            android:minLines="2"
+            android:layout_marginBottom="8dp" />
+
+        <Button
+            android:id="@+id/saveReportBtn"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Save Report" />
+    </LinearLayout>
+</ScrollView>

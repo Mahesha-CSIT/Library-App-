@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    package="com.example.libraryapp">
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.LibraryApp"
+        tools:targetApi="31">
+        <activity
+            android:name=".generate_report"
+            android:exported="false" />
+        <activity
+            android:name=".manage_user"
+            android:exported="false" />
+        <activity
+            android:name=".remove_book"
+            android:exported="true" />
+        <activity
+            android:name=".Add_book"
+            android:exported="true" />
+        <activity
+            android:name=".Admin_dashboard"
+            android:exported="true" />
+        <activity
+            android:name=".Settings"
+            android:exported="false" />
+        <activity
+            android:name=".Return_history"
+            android:exported="false" />
+        <activity
+            android:name=".Fine_history"
+            android:exported="false" />
+        <activity
+            android:name=".borrow_history"
+            android:exported="true" />
+        <activity
+            android:name=".searchbook"
+            android:exported="true" />
+        <activity
+            android:name=".dashboard_user"
+            android:exported="true" /> <!-- Launcher Activity -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity> <!-- Signup Activity -->
+        <activity
+            android:name=".SignupActivity"
+            android:exported="false" />
+    </application>
+
+</manifest>
